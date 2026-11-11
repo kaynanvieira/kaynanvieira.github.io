@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaynan Vieira Cardoso — Portfólio de desenvolvimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <span class="brand">Kaynan Vieira</span>
+      <div class="nav-links">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#skills">Skills</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="rain" aria-hidden="true" id="rain"></div>
+      <div class="hero-content">
+        <h1 class="greeting">Olá! Sou o <span class="no-break">Kaynan Vieira</span></h1>
+        <p class="hero-sub">Analista de TI e Desenvolvedor Full Stack Jr, cursando Sistemas de Informação no CEFET/RJ e construindo soluções de software.</p>
+        <div class="hero-links">
+          <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+          <a class="btn btn-ghost" href="https://github.com/kaynanvieira" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="sobre" class="about">
+      <div class="section-head">
+        <h2 class="section-title">Sobre mim</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="assets/img/kaynan.jpg" alt="Foto de Kaynan Vieira Cardoso">
+        </div>
+        <div class="about-text">
+          <p>Comecei na área de TI em 2023, como estagiário, e fui evoluindo na mesma empresa: suporte, infraestrutura, sistemas corporativos e bancos de dados, até chegar à análise de TI em março de 2026. No caminho, aprendi a resolver problemas que não vêm com manual: servidores, impressoras térmicas, consultas SQL, gente esperando uma solução.</p>
+          <p>Em setembro de 2026, passei a atuar no desenvolvimento de soluções internas como Desenvolvedor Full Stack Júnior, em paralelo às atividades de TI. Venho aprofundando meus conhecimentos em JavaScript, PHP e Java, e estudando TypeScript, React, Spring Boot e PostgreSQL.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="section-head">
+        <h2 class="section-title">Projetos</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- LINHA 1 -->
+        <a class="project-card" href="https://github.com/kaynanvieira/planejai" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="planejai.jpeg">
+            <img src="assets/img/projects/planejai.jpeg" alt="Prévia do projeto Planej.ai" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Planej.ai</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Educador financeiro com simulações guiadas, diagnóstico via IA (Gemini), histórico de simulações e chat de acompanhamento.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Gemini API</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/kaynanvieira/zebra-splitter" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="zebrasplitter.jpeg">
+            <img src="assets/img/projects/zebrasplitter.jpeg" alt="Prévia do projeto Zebra-Splitter" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Zebra-Splitter</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Solução emergencial em PHP desenvolvida para interceptar e tratar arquivos de impressão ZPL (.prn).</p>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">ZPL</span>
+              <span class="tag">Automação</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/kaynanvieira/cinemanager" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="cinemanager.jpeg">
+            <img src="assets/img/projects/cinemanager.jpeg" alt="Prévia do projeto Cinemanager" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>CineManager</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Página interativa para gestão de filmes, avaliações e catálogo de notas.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- LINHA 2 -->
+        <a class="project-card" href="https://github.com/kaynanvieira/hashtaurante-react-menu" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="hashtaurante.jpeg">
+            <img src="assets/img/projects/hashtaurante.jpeg" alt="Prévia do projeto Hashtaurante" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Hashtaurante</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Cardápio digital interativo para restaurante, com filtro por categoria e renderização dinâmica de componentes.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/kaynanvieira/applewatch-clone" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="apple watch.jpeg">
+            <img src="assets/img/projects/apple watch.jpeg" alt="Prévia do projeto Apple Watch Clone" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Apple Watch Clone</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Página de produto interativa: troca de imagens, cores e tamanhos de caixa dinamicamente pelo DOM.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">DOM</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/kaynanvieira/audiobooks-dom-casmurro" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="dom casmurro.jpeg">
+            <img src="assets/img/projects/dom casmurro.jpeg" alt="Prévia do projeto Audiobook — Dom Casmurro" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Audiobook — Dom Casmurro</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Tocador de áudio interativo para o audiobook de Machado de Assis, com navegação entre capítulos.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- LINHA 3 -->
+        <a class="project-card" href="https://github.com/kaynanvieira/piano-js" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="piano.jpeg">
+            <img src="assets/img/projects/piano.jpeg" alt="Prévia do projeto Piano JS" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Piano JS</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Piano interativo tocado pelo teclado, feito em JavaScript puro manipulando áudio e DOM.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/kaynanvieira/ninja-noms" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="ninjanoms.jpeg">
+            <img src="assets/img/projects/ninjanoms.jpeg" alt="Prévia do projeto Ninja-Noms" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>Ninja-Noms</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Single Page Application moderna de culinária e fast-food, refatorada para uma arquitetura em React + Vite.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">CSS Modules</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/kaynanvieira/alura-books" target="_blank" rel="noopener">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="thumb" data-label="alurabooks.jpeg">
+            <img src="assets/img/projects/alurabooks.jpeg" alt="Prévia do projeto alura-books" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-title">
+              <h3>alura-books</h3>
+              <svg class="ext" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <p>Aplicação web focada no desenvolvimento da interface da livraria Alura Books utilizando componentes estilizados.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Styled-Components</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="more-projects">
+        <p>Esses são os projetos que já organizei para mostrar aqui. Os demais repositórios estão em andamento ou são de estudo.</p>
+        <a href="https://github.com/kaynanvieira?tab=repositories" target="_blank" rel="noopener">Ver todos os repositórios ↗</a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head">
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill"><img src="https://skillicons.dev/icons?i=html" alt="" loading="lazy"><span>HTML</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=css" alt="" loading="lazy"><span>CSS</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=js" alt="" loading="lazy"><span>JavaScript</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=php" alt="" loading="lazy"><span>PHP</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=java" alt="" loading="lazy"><span>Java</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=c" alt="" loading="lazy"><span>C</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=mysql" alt="" loading="lazy"><span>MySQL</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=nodejs" alt="" loading="lazy"><span>Node.js</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=vite" alt="" loading="lazy"><span>Vite</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=git" alt="" loading="lazy"><span>Git</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=github" alt="" loading="lazy"><span>GitHub</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=postman" alt="" loading="lazy"><span>Postman</span></div>
+      </div>
+
+      <h3 class="skills-sub">Estudando atualmente</h3>
+      <div class="skills-grid">
+        <div class="skill"><img src="https://skillicons.dev/icons?i=ts" alt="" loading="lazy"><span>TypeScript</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=react" alt="" loading="lazy"><span>React</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=spring" alt="" loading="lazy"><span>Spring Boot</span></div>
+        <div class="skill"><img src="https://skillicons.dev/icons?i=postgres" alt="" loading="lazy"><span>PostgreSQL</span></div>
+      </div>
+    </section>
+
+    <section id="formacao">
+      <div class="section-head">
+        <h2 class="section-title">Formação e experiência</h2>
+      </div>
+      <div class="log">
+        <div class="log-entry current">
+          <span class="log-date">09/2026 — atual</span>
+          <h3 class="log-role">Desenvolvedor Full Stack Júnior</h3>
+          <p class="log-desc">Atuação no desenvolvimento de soluções internas, em paralelo às atividades de TI.</p>
+        </div>
+        <div class="log-entry">
+          <span class="log-date">03/2026 — 09/2026</span>
+          <h3 class="log-role">Analista de TI I</h3>
+          <p class="log-desc">Análise de TI aplicando a experiência acumulada em suporte, sistemas e infraestrutura.</p>
+        </div>
+        <div class="log-entry">
+          <span class="log-date">07/2025 — 03/2026</span>
+          <h3 class="log-role">Assistente de TI II</h3>
+          <p class="log-desc">Sistemas corporativos, infraestrutura, suporte técnico e atividades de banco de dados.</p>
+        </div>
+        <div class="log-entry">
+          <span class="log-date">09/2023 — 07/2025</span>
+          <h3 class="log-role">Assistente de TI I</h3>
+          <p class="log-desc">Suporte e rotinas de tecnologia da CCN Distribuidora: usuários, equipamentos, impressoras térmicas Zebra e sistemas do centro de distribuição.</p>
+        </div>
+        <div class="log-entry">
+          <span class="log-date">02/2023 — 09/2023</span>
+          <h3 class="log-role">Estagiário de TI</h3>
+          <p class="log-desc">Início da experiência profissional em tecnologia.</p>
+        </div>
+        <div class="log-entry">
+          <span class="log-date">graduação em andamento</span>
+          <h3 class="log-role">Sistemas de Informação — CEFET/RJ</h3>
+          <p class="log-desc">Formação conciliada com a experiência profissional em TI.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="section-head">
+        <h2 class="section-title">Contato</h2>
+      </div>
+      <p class="contact-intro">Tem um projeto em mente ou quer trocar uma ideia? Me chame por um dos canais abaixo.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:kaynan.vieira.c@gmail.com">
+          <img src="https://skillicons.dev/icons?i=gmail" alt="" loading="lazy">
+          <span><b>E-mail</b><span class="contact-val">kaynan.vieira.c@gmail.com</span></span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/kaynanvieirac/" target="_blank" rel="noopener">
+          <img src="https://skillicons.dev/icons?i=linkedin" alt="" loading="lazy">
+          <span><b>LinkedIn</b><span class="contact-val">in/kaynanvieirac</span></span>
+        </a>
+        <a class="contact-card" href="https://github.com/kaynanvieira" target="_blank" rel="noopener">
+          <img src="https://skillicons.dev/icons?i=github" alt="" loading="lazy">
+          <span><b>GitHub</b><span class="contact-val">kaynanvieira</span></span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Desenvolvido por Kaynan Vieira · © 2026 Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
