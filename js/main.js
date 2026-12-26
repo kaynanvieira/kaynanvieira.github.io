@@ -20,3 +20,40 @@ document.querySelectorAll('.thumb img').forEach(function (img) {
   img.addEventListener('error', hide);
   if (img.complete && img.naturalWidth === 0) hide();
 });
+
+// Menu mobile (hambúrguer)
+(function () {
+  var toggle = document.getElementById('menuToggle');
+  var menu = document.getElementById('navLinks');
+  if (!toggle || !menu) return;
+
+  function setOpen(open) {
+    menu.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  }
+
+  toggle.addEventListener('click', function () {
+    setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  // fecha ao escolher um link
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { setOpen(false); });
+  });
+
+  // fecha com Esc
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') setOpen(false);
+  });
+
+  // fecha ao tocar fora do menu
+  document.addEventListener('click', function (e) {
+    if (!menu.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+  });
+
+  // se a tela voltar a ser larga, deixa o menu fechado
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 700) setOpen(false);
+  });
+})();
